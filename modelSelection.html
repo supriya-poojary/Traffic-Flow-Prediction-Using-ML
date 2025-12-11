@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Select Model | TrafficFlow AI</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <div class="logo">
+                <img src="assets/images/logo.png" alt="TrafficFlow AI Logo">
+                <span>TrafficFlow AI</span>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="dashboard.html">Prediction Dashboard</a></li>
+                <li><a href="modelSelection.html">Select Model</a></li>
+                <li><a href="index.html#how-it-works">How It Works</a></li>
+                <li><a href="methodology.html">About Us</a></li>
+
+            </ul>
+            <div class="theme-switch-container">
+                <label class="theme-switch" for="theme-toggle">
+                    <input type="checkbox" id="theme-toggle" />
+                    <span class="slider round"></span>
+                </label>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <h1>Meet Our AI Specialists</h1>
+            <p>Choose the prediction engine that best fits your needs.</p>
+        </section>
+
+        <section class="selection-grid">
+
+            <div class="model-card-wrapper" data-model="xgboost">
+                <img src="assets/images/xgboost-card.jpg" class="card-bg-image" alt="XGBoost">
+                <div class="model-card-content">
+                    <div class="icon-box"><i class="fas fa-rocket"></i></div>
+                    <h3>XGBoost</h3>
+                    <h4>Performance Predictor</h4>
+                    <p>High-speed, accurate congestion analysis.</p>
+                    <button class="select-btn btn-xgboost">Select</button>
+                </div>
+            </div>
+
+            <div class="model-card-wrapper" data-model="lstm">
+                <img src="assets/images/lstm-card.jpg" class="card-bg-image" alt="LSTM">
+                <div class="model-card-content">
+                    <div class="icon-box"><i class="fas fa-chart-line"></i></div>
+                    <h3>LSTM</h3>
+                    <h4>Future Forecaster</h4>
+                    <p>24-hour trend predictions based on time series.</p>
+                    <button class="select-btn btn-lstm">Select</button>
+                </div>
+            </div>
+
+            <div class="model-card-wrapper" data-model="catboost">
+                <img src="assets/images/catboost-card.jpg" class="card-bg-image" alt="CatBoost">
+                <div class="model-card-content">
+                    <div class="icon-box"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3>CatBoost</h3>
+                    <h4>Context Predictor</h4>
+                    <p>Understands events and location context.</p>
+                    <button class="select-btn btn-catboost">Select</button>
+                </div>
+            </div>
+
+            <div class="model-card-wrapper" data-model="randomforest">
+                <img src="assets/images/randomforest-card.jpg" class="card-bg-image" alt="Random Forest">
+                <div class="model-card-content">
+                    <div class="icon-box"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>Random Forest</h3>
+                    <h4>Speed Specialist</h4>
+                    <p>Reliable average speed estimations.</p>
+                    <button class="select-btn btn-randomforest">Select</button>
+                </div>
+            </div>
+
+            <div class="model-card-wrapper" data-model="kmeans">
+                <img src="assets/images/kmeans-card.jpg" class="card-bg-image" alt="K-Means">
+                <div class="model-card-content">
+                    <div class="icon-box"><i class="fas fa-project-diagram"></i></div>
+                    <h3>K-Means</h3>
+                    <h4>Pattern Detective</h4>
+                    <p>Identifies historical traffic profiles.</p>
+                    <button class="select-btn btn-kmeans">Select</button>
+                </div>
+            </div>
+
+            <div class="model-card-wrapper" data-model="hybrid">
+                <img src="assets/images/hybrid-card.jpg" class="card-bg-image" alt="Hybrid">
+                <div class="model-card-content">
+                    <div class="icon-box"><i class="fas fa-brain"></i></div>
+                    <h3>Hybrid</h3>
+                    <h4>Ultimate Accuracy</h4>
+                    <p>Combines all models for the best result.</p>
+                    <button class="select-btn btn-hybrid">Select</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2025 TrafficFlow AI. All rights reserved.</p>
+            <p>A project by Group 31. Built with ❤️ in India.</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="assets/js/model-selection.js"></script>
+
+</body>
+
+</html>
